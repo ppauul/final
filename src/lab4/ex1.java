@@ -9,7 +9,6 @@ public class ex1 {
         for (int i = 0; i < w; i++ )
         {
            System.out.print("_");
-
         }
         System.out.println();
         for (int j = 0; j < h - 2; j++)
@@ -26,7 +25,6 @@ public class ex1 {
             for (int i = 0; i < w; i++ )
             {
                 System.out.print("_");
-
             }
             System.out.println();
         }
